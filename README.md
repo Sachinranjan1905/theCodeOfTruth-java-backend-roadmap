@@ -7,6 +7,8 @@
 
 **A complete, no-fluff, project-driven roadmap from Java fundamentals to production-grade backend engineering.**
 
+> **theCodeOfTruth** — Learn nothing you cannot explain. Ship nothing you have not tested.
+
 *Documented, structured, and maintained under the `theCodeOfTruth` standard — every phase explains not just* **what** *to learn, but* **why** *it matters and what it unlocks for you as an engineer.*
 
 ![Java](https://img.shields.io/badge/Java-17%2B-orange?logo=openjdk&logoColor=white)
@@ -29,6 +31,8 @@
 Most "roadmaps" are a list of buzzwords with no context — you're told *what* to learn but never *why*, so it's easy to memorize topics without building real understanding. This repository is different: **every phase includes a dedicated explanation of why it exists, what problem it solves, and what capability it unlocks for you as a backend engineer** — the same way a senior engineer would onboard someone onto a real codebase.
 
 This isn't a tutorial list. It's a **structured curriculum with checkpoints, two flagship projects, and a professional-grade production skillset**, built to take you from "knows Java syntax" to "can be trusted to ship backend systems in production."
+
+The standard throughout this roadmap is the standard expected of an experienced backend engineer: explicit API contracts, secure defaults, observable behavior, reliable tests, database correctness, operational readiness, and maintainable design.
 
 > ⭐ **Star this repo** if it helps you — it keeps this roadmap alive and helps others find it.
 
@@ -109,7 +113,7 @@ Every phase below links to its **own markdown file**, which explains: *why the p
 |---|---|:---:|
 | **Employee Management API** | Full CRUD REST API — Spring Boot + JPA + MySQL, with DTOs, validation, and global exception handling | [Phase 4](phases/04-rest-api-employee-project.md) |
 | **Authentication System** | JWT-based auth with access/refresh tokens, password hashing, and RBAC | [Phase 6](phases/06-spring-security-jwt.md) |
-| **Microservices Demo** | Multi-service system with API Gateway, Service Discovery, Config Server, and Kafka | [Phase 10](phases/10-microservices.md) |
+| **Microservices Demo** | Planned multi-service system with API Gateway, Service Discovery, Config Server, and Kafka | [Phase 10](phases/10-microservices.md) |
 
 ---
 
@@ -168,7 +172,7 @@ theCodeOfTruth-java-backend-roadmap/
 │   ├── employee-management-api/
 │   └── auth-system/
 ├── docs/
-│   └── architecture-diagram.png
+│   └── README.md                 # Documentation index and design notes
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -205,7 +209,7 @@ theCodeOfTruth-java-backend-roadmap/
 
 ## 🛠 Tech Stack
 
-`Java` · `Spring Boot` · `Spring Security` · `Spring Data JPA` · `Hibernate` · `MySQL` · `Redis` · `Kafka` · `Docker` · `Maven` · `JUnit 5` · `Mockito` · `Testcontainers` · `AWS` · `GitHub Actions`
+`Java 21 LTS` · `Spring Boot 3.x` · `Spring Security` · `Spring Data JPA` · `Hibernate` · `MySQL` · `Redis` · `Kafka` · `Docker` · `Maven` · `JUnit 5` · `Mockito` · `Testcontainers` · `AWS` · `GitHub Actions`
 
 ---
 
